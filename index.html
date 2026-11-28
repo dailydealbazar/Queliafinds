@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+(function(){try{var s=localStorage.getItem('qf-theme');if(!s){s=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',s);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('themeToggle');if(!b)return;var paint=function(){b.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'\u2600\uFE0F Light':'\uD83C\uDF19 Dark';};b.addEventListener('click',function(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('qf-theme',t);}catch(e){}paint();});paint();});
+</script>
 <meta name="google-site-verification" content="7o0jev55BeI-810fVLVqob9dhv0WC_KsKOV3EKLCDDg" />
 <meta name="p:domain_verify" content="592e8757884b58a0848043750318c921" />
 <meta charset="UTF-8">
@@ -84,6 +88,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 <input type="search" name="q" placeholder="Search products..." aria-label="Search products">
 <button type="submit" aria-label="Search">🔍</button>
 </form>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">🌙 Dark</button>
 <select id="countrySelect" class="country-select" aria-label="Select your country"></select>
 
 </header>
@@ -92,6 +97,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 <div class="hero-inner">
 <div class="hero-copy">
 <p class="hero-eyebrow">✦ Handpicked finds · Updated daily</p>
+<p class="hero-eyebrow">Trending on Pinterest</p>
 <h1>Discover Something<br><span class="accent-text">Better.</span></h1>
 <p class="hero-sub">Explore handpicked finds for everyday living.</p>
 <div class="hero-actions">
@@ -106,10 +112,10 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 </div>
 <div class="hero-visual">
 <div class="hero-grid">
-<a href="product.html?id=bosecxting-pro-tws-earphones-hifi"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/bosecxting-pro-tws-earphones-hifi/main.jpg" alt="BOSECXTING Pro TWS Earphones HiFi"></a>
-<a href="product.html?id=women-faux-fur-puffer"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/women-faux-fur-puffer/main.jpg" alt="Women Faux Fur Puffer Coat"></a>
-<a href="product.html?id=kids-digital-camera-unicorn-32gb"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/kids-digital-camera-unicorn-32gb/main.jpg" alt="Kids Digital Camera Unicorn 32GB"></a>
-<a href="product.html?id=glycolic-acid-70-30ml"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/glycolic-acid-70-30ml/main.jpg" alt="Glycolic Acid 70% 30ml"></a>
+<a href="product.html?id=almond-cat-eye-press-on-nails"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/almond-cat-eye-press-on-nails/main.jpg" alt="Almond Cat-Eye Press-On Nails"></a>
+<a href="product.html?id=denokin-digital-espresso-machine"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/denokin-digital-espresso-machine/main.jpg" alt="DENOKIN Digital Espresso Machine"></a>
+<a href="product.html?id=bafengs-rainbow-knife-set"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/bafengs-rainbow-knife-set/main.jpg" alt="BAFENGS Rainbow Knife Set"></a>
+<a href="product.html?id=christmas-gnome-faceless-doll-night-light"><img src="https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/christmas-gnome-faceless-doll-night-light/main.jpg" alt="Christmas Gnome Faceless Doll Night Light"></a>
 </div>
 </div>
 </div>

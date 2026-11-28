@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+(function(){try{var s=localStorage.getItem('qf-theme');if(!s){s=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',s);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('themeToggle');if(!b)return;var paint=function(){b.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'\u2600\uFE0F Light':'\uD83C\uDF19 Dark';};b.addEventListener('click',function(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('qf-theme',t);}catch(e){}paint();});paint();});
+</script>
 <meta charset="UTF-8">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -137,6 +141,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 <input type="search" name="q" placeholder="Search products..." aria-label="Search products">
 <button type="submit" aria-label="Search">🔍</button>
 </form>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">🌙 Dark</button>
 <select id="countrySelect" class="country-select" aria-label="Select your country"></select>
 
 </header>

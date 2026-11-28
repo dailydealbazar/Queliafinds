@@ -392,3 +392,28 @@ main.page h2{color:var(--navy);margin-top:36px}
 /* Real Quelia Finds logo (navy on white) in a white badge on the dark header/footer */
 .logo-img{height:44px;width:auto;display:block;background:#fff;border-radius:10px;padding:6px 12px}
 .foot-logo-img{height:40px;width:auto;display:block;background:#fff;border-radius:10px;padding:6px 12px}
+
+/* Dark / light theme toggle (Atif 2026-11-28) — auto-detects laptop setting, toggle in header, choice saved */
+.theme-toggle{margin-left:12px;background:transparent;border:1.5px solid rgba(255,255,255,.4);color:#fff;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer;font-family:inherit;white-space:nowrap;flex:0 0 auto}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+html[data-theme="dark"]{--bg:#0D1826;--ink:#E7EDF5;--muted:#9AA9BD;--line:#22344C;--accent-dark:#F08A35}
+html[data-theme="dark"] .hero,html[data-theme="dark"] .cat-card,html[data-theme="dark"] .home-section,html[data-theme="dark"] .p-card,html[data-theme="dark"] .sidebar{background:#131F31}
+html[data-theme="dark"] .hero-copy h1,html[data-theme="dark"] .hero-stats b,html[data-theme="dark"] .shop-section h2,html[data-theme="dark"] .cat-card h3,html[data-theme="dark"] .home-section h2,html[data-theme="dark"] .why-card h3,html[data-theme="dark"] .p-body h3,html[data-theme="dark"] .p-body h3 a,html[data-theme="dark"] .p-price,html[data-theme="dark"] .pd-info h1,html[data-theme="dark"] .pd-price,html[data-theme="dark"] main.page h1,html[data-theme="dark"] main.page h2,html[data-theme="dark"] .faq-item h3,html[data-theme="dark"] .sidebar h3,html[data-theme="dark"] .shop-tools .count,html[data-theme="dark"] .ship-box h4,html[data-theme="dark"] .lead{color:#EDF2F8}
+html[data-theme="dark"] .cat-pill{background:#16283F;color:#EDF2F8}
+html[data-theme="dark"] .shop-tools input[type=search],html[data-theme="dark"] .shop-tools select,html[data-theme="dark"] .sidebar input[type=number],html[data-theme="dark"] .sidebar input[type=text]{background:#16283F;color:#EDF2F8}
+html[data-theme="dark"] .hero-grid a{background:#16283F}
+html[data-theme="dark"] #productGrid .p-media,html[data-theme="dark"] .p-card img,html[data-theme="dark"] .pd-gallery img{background:#16283F}
+html[data-theme="dark"] .pd-copy{background:#131F31;color:#EDF2F8;border-color:#33507A}
+html[data-theme="dark"] .p-copy{background:#131F31;color:#EDF2F8;border-color:#33507A}
+html[data-theme="dark"] .pd-copy:hover,html[data-theme="dark"] .p-copy:hover{background:#1B2E47}
+html[data-theme="dark"] .shop-trust span,html[data-theme="dark"] .pd-trust span{background:#16283F;color:#EDF2F8}
+html[data-theme="dark"] .pd-specs td{background:#131F31}
+html[data-theme="dark"] .pd-specs td:first-child{background:#16283F}
+html[data-theme="dark"] .ship-box{background:#12233A}
+html[data-theme="dark"] .note{background:#2A2118;border-color:#5A4020}
+html[data-theme="dark"] .delivery-box{background:#0F2A1A;border-color:#1D4A2E}
+html[data-theme="dark"] .delivery-box h4{color:#4ADE80}
+html[data-theme="dark"] .sidebar .side-cat.active{background:#2A2118}
+html[data-theme="dark"] .sidebar .side-cat:hover{background:#1B2E47}
+html[data-theme="dark"] .filter-close{color:#EDF2F8}
+html[data-theme="dark"] .yt-sub-strip{border-color:rgba(255,255,255,.2)}
