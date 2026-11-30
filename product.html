@@ -18,6 +18,22 @@ document.addEventListener('DOMContentLoaded',function(){var b=document.getElemen
 <meta property="og:description" content="Product details at Quelia Finds — real prices, honest reviews and secure checkout with buyer protection on AliExpress.">
 <meta property="og:image" content="https://queliafinds.publicvm.com/assets/quelia-logo.png">
 <link rel="canonical" id="canonicalLink" href="https://queliafinds.publicvm.com/product.html">
+<script>
+/* Day-14 traffic fix (2026-11-30): set the product canonical + og:url synchronously
+   at parse time from ?id=, so crawlers see the real per-product canonical in the
+   early DOM instead of the bare product.html fallback (which is a "Product not
+   found" page — Google ignored it and picked a random other product as canonical).
+   The later product-load script still updates the same tags with the same values. */
+try {
+  var _pid = new URLSearchParams(location.search).get('id');
+  if (_pid) {
+    var _curl = 'https://queliafinds.publicvm.com/product.html?id=' + encodeURIComponent(_pid);
+    document.getElementById('canonicalLink').href = _curl;
+    var _og = document.querySelector('meta[property="og:url"]');
+    if (_og) _og.setAttribute('content', _curl);
+  }
+} catch (e) {}
+</script>
 <script type="application/ld+json" id="productJsonLd"></script>
 <link rel="stylesheet" href="style.css?v=200">
 <script src="countries.js?v=3"></script>
