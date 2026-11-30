@@ -26518,6 +26518,157 @@ const PRODUCTS = [
     added: 1051,
     popular: false
   }
+,
+  {
+    id: "short-press-on-acrylic-nails-24pcs",
+    name: "24Pcs/Box Short False Nails",
+    short: "Short False Nails 24Pcs",
+    price: 2.78,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "fashion-beauty",
+    categoryName: "Fashion & Beauty",
+    link: "https://s.click.aliexpress.com/e/_c4O1EqdR",
+    images: [
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/short-press-on-acrylic-nails-24pcs/main.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/short-press-on-acrylic-nails-24pcs/photo-2.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/short-press-on-acrylic-nails-24pcs/photo-3.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/short-press-on-acrylic-nails-24pcs/photo-4.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/short-press-on-acrylic-nails-24pcs/photo-5.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/short-press-on-acrylic-nails-24pcs/photo-6.jpg"
+    ],
+    poster: "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/short-press-on-acrylic-nails-24pcs/ad-photo.png",
+    desc: "24pcs/box short false nails.",
+    specs: [["Type", "24Pcs/Box Short False Nails (per listing)"], ["Seller", "New Ease Shop 93.0%"]],
+    added: 1052,
+    popular: false
+  },
+  {
+    id: "multifunction-vegetable-fruit-peeler-julienne-cutter",
+    name: "Multifunction Kitchen Peeler Vegetable Fruit Peeler Julienne Cutter",
+    short: "Multifunction Kitchen Peeler",
+    price: 4.23,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "home-kitchen",
+    categoryName: "Home & Kitchen",
+    link: "https://s.click.aliexpress.com/e/_c2Q0y7ad",
+    images: [
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/multifunction-vegetable-fruit-peeler-julienne-cutter/main.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/multifunction-vegetable-fruit-peeler-julienne-cutter/photo-2.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/multifunction-vegetable-fruit-peeler-julienne-cutter/photo-3.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/multifunction-vegetable-fruit-peeler-julienne-cutter/photo-4.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/multifunction-vegetable-fruit-peeler-julienne-cutter/photo-5.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/multifunction-vegetable-fruit-peeler-julienne-cutter/photo-6.jpg"
+    ],
+    poster: "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/multifunction-vegetable-fruit-peeler-julienne-cutter/ad-photo.png",
+    desc: "Multifunction kitchen peeler, vegetable fruit peeler, julienne cutter.",
+    specs: [["Type", "Multifunction Kitchen Peeler Vegetable Fruit Peeler Julienne Cutter (per listing)"], ["Seller", "Prime Goods 92.6%"]],
+    added: 1053,
+    popular: false
+  },
+  {
+    id: "wacaco-minipresso-ns2-portable-espresso-maker",
+    name: "WACACO Minipresso NS2 Portable Espresso Maker Capsule Hand-Pumped No Electricity",
+    short: "WACACO Minipresso NS2 Espresso Maker",
+    price: 54.02,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "electronics",
+    categoryName: "Electronics",
+    link: "https://s.click.aliexpress.com/e/_c4N3myY9",
+    images: [
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/wacaco-minipresso-ns2-portable-espresso-maker/main.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/wacaco-minipresso-ns2-portable-espresso-maker/photo-2.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/wacaco-minipresso-ns2-portable-espresso-maker/photo-3.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/wacaco-minipresso-ns2-portable-espresso-maker/photo-4.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/wacaco-minipresso-ns2-portable-espresso-maker/photo-5.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/wacaco-minipresso-ns2-portable-espresso-maker/photo-6.jpg"
+    ],
+    poster: "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/wacaco-minipresso-ns2-portable-espresso-maker/ad-photo.png",
+    desc: "WACACO Minipresso NS2 portable espresso maker, capsule, hand-pumped, no electricity.",
+    specs: [["Type", "WACACO Minipresso NS2 Portable Espresso Maker Capsule Hand-Pumped No Electricity (per listing)"], ["Seller", "wacaco Official Store 99.1%"]],
+    added: 1054,
+    popular: false
+  },
+  {
+    id: "ffp2-kn95-protective-face-mask-200pcs",
+    name: "FFP2/KN95 Protective Face Mask 200PCS Bulk Pack",
+    short: "FFP2/KN95 Protective Mask 200Pcs",
+    price: 42.10,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "health-care",
+    categoryName: "Health & Personal Care",
+    link: "https://s.click.aliexpress.com/e/_c457ogZf",
+    images: [
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/ffp2-kn95-protective-face-mask-200pcs/main.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/ffp2-kn95-protective-face-mask-200pcs/photo-2.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/ffp2-kn95-protective-face-mask-200pcs/photo-3.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/ffp2-kn95-protective-face-mask-200pcs/photo-4.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/ffp2-kn95-protective-face-mask-200pcs/photo-5.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/ffp2-kn95-protective-face-mask-200pcs/photo-6.jpg"
+    ],
+    poster: "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/ffp2-kn95-protective-face-mask-200pcs/ad-photo.png",
+    desc: "FFP2/KN95 protective face mask, 200pcs bulk pack.",
+    specs: [["Type", "FFP2/KN95 Protective Face Mask 200PCS Bulk Pack (per listing)"], ["Seller", "JingChi Franchise Store 94.5%"]],
+    added: 1055,
+    popular: false
+  },
+  {
+    id: "20cm-kitchen-grater-lemon-citrus-zester",
+    name: "20cm Kitchen Grater Lemon Citrus Zester",
+    short: "20cm Kitchen Grater Zester",
+    price: 4.44,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "home-kitchen",
+    categoryName: "Home & Kitchen",
+    link: "https://s.click.aliexpress.com/e/_c3ilBLNb",
+    images: [
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/main.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/photo-2.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/photo-3.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/photo-4.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/photo-5.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/photo-6.jpg"
+    ],
+    poster: "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/ad-photo.png",
+    desc: "20cm kitchen grater, lemon citrus zester.",
+    specs: [["Type", "20cm Kitchen Grater Lemon Citrus Zester (per listing)"], ["Seller", "Shop1102802321 Store 94.5%"]],
+    added: 1056,
+    popular: false
+  },
+  {
+    id: "adult-fish-shape-kn95-ffp2-face-mask-10pcs",
+    name: "Adult Fish Shape Certified KN95 FFP2 Face Mask 10pcs",
+    short: "Fish-Shape KN95 Face Mask 10Pcs",
+    price: 4.25,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "health-care",
+    categoryName: "Health & Personal Care",
+    link: "https://s.click.aliexpress.com/e/_c3Qx0EuV",
+    images: [
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/adult-fish-shape-kn95-ffp2-face-mask-10pcs/main.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/adult-fish-shape-kn95-ffp2-face-mask-10pcs/photo-2.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/adult-fish-shape-kn95-ffp2-face-mask-10pcs/photo-3.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/adult-fish-shape-kn95-ffp2-face-mask-10pcs/photo-4.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/adult-fish-shape-kn95-ffp2-face-mask-10pcs/photo-5.jpg",
+      "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/adult-fish-shape-kn95-ffp2-face-mask-10pcs/photo-6.jpg"
+    ],
+    poster: "https://res.cloudinary.com/oyazitkv/image/upload/f_auto,q_auto/daily-deal-bazar/adult-fish-shape-kn95-ffp2-face-mask-10pcs/ad-photo.png",
+    desc: "Adult fish shape certified KN95 FFP2 face mask, 10pcs.",
+    specs: [["Type", "Adult Fish Shape Certified KN95 FFP2 Face Mask 10pcs (per listing)"], ["Seller", "Shop1102637639 Store 89.8%"]],
+    added: 1057,
+    popular: false
+  }
 
 ];
 
