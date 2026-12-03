@@ -1,0 +1,51 @@
+# Deploy Quelia Finds to GitHub Pages.
+#
+# The site is a static site, but product pages are pre-rendered at build
+# time: prerender_products.py reads products.js and writes one static HTML
+# file per product into products/<slug>.html, so Googlebot, ChatGPT and
+# link-preview bots see the full product content without JavaScript.
+# The generated pages are a build artifact — they are NOT committed to the
+# repo; this workflow regenerates them from the current products.js on
+# every push to main. (Local copy of the generator is also kept in the repo
+# root for verification: python3 prerender_products.py --root . )
+name: Deploy Quelia Finds
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Generate pre-rendered product pages
+        run: python3 prerender_products.py --root .
+      - name: Check generated pages
+        run: |
+          test "$(ls products | wc -l)" -ge 1000
+          grep -q "Moka Pot Stovetop Espresso Maker" products/moka-pot-stovetop-espresso-maker.html
+          grep -q "application/ld+json" products/moka-pot-stovetop-espresso-maker.html
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

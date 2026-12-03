@@ -154,7 +154,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 <div class="foot-bottom">© 2026 Quelia Finds — Discover Something Better. Some links are affiliate links; we may earn a small commission at no extra cost to you.</div>
 </footer>
 
-<script src="products.js?v=291"></script>
+<script src="products.js?v=292"></script>
 <script>
 const params = new URLSearchParams(location.search);
 const PER_PAGE = 12;
@@ -191,7 +191,7 @@ function buildCatNav() {
   if (!strip || typeof PRODUCTS === "undefined") return;
   const shuffled = PRODUCTS.slice();
   for (let i = shuffled.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]]; }
-  const items = shuffled.slice(0, 12).map(p => `<a href="product.html?id=${p.id}"><img src="${p.images[0]}" alt="${p.short}" loading="lazy"></a>`).join("");
+  const items = shuffled.slice(0, 12).map(p => `<a href="products/${p.id}.html"><img src="${p.images[0]}" alt="${p.short}" loading="lazy"></a>`).join("");
   strip.innerHTML = `<div class="strip-track">${items}${items}</div>`;
 })();
 
@@ -227,10 +227,10 @@ function card(p) {
   const old = p.oldPrice ? `<s>${DDB.formatPrice(p.oldPrice)}</s>` : "";
   const rating = p.rating ? `<div class="p-rating">★ ${p.rating}</div>` : "";
   return `<article class="p-card">
-    <a class="p-media" href="product.html?id=${p.id}">${offBadge(p)}${badge}<img src="${p.images[0]}" alt="${p.short}" loading="lazy"></a>
+    <a class="p-media" href="products/${p.id}.html">${offBadge(p)}${badge}<img src="${p.images[0]}" alt="${p.short}" loading="lazy"></a>
     <div class="p-body">
       <div class="p-head">
-        <h3><a href="product.html?id=${p.id}">${p.short}</a></h3>
+        <h3><a href="products/${p.id}.html">${p.short}</a></h3>
         <div class="p-price">${DDB.formatPrice(p.price)}</div>
       </div>
       <div class="p-sub">
@@ -246,7 +246,7 @@ function card(p) {
 }
 
 function copyProductLink(id, btn) {
-  const url = "https://queliafinds.publicvm.com/product.html?id=" + id;
+  const url = "https://queliafinds.publicvm.com/products/" + id + ".html;
   const done = () => { const t = btn.dataset.label || btn.textContent; btn.dataset.label = t; btn.textContent = "✓ Copied!"; setTimeout(() => { btn.textContent = t; }, 2000); };
   const fallback = () => { const ta = document.createElement("textarea"); ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta); };
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done).catch(fallback); }

@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded',function(){var b=document.getElemen
 try {
   var _pid = new URLSearchParams(location.search).get('id');
   if (_pid) {
-    var _curl = 'https://queliafinds.publicvm.com/product.html?id=' + encodeURIComponent(_pid);
+    var _curl = 'https://queliafinds.publicvm.com/products/' + encodeURIComponent(_pid) + '.html';
     document.getElementById('canonicalLink').href = _curl;
     var _og = document.querySelector('meta[property="og:url"]');
     if (_og) _og.setAttribute('content', _curl);
@@ -84,6 +84,12 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 
 <div class="wrap">
 <div class="crumb" style="margin-top:24px"><a href="./">Home</a> → <a href="shop.html">Shop</a> → <span id="crumbName">Product</span></div>
+<noscript><div class="pd-layout"><div class="pd-info">
+<h1>Quelia Finds — Product</h1>
+<p class="pd-desc">This product page loads its details with JavaScript. Every product also has its own page with photos, price and Buy Now link — use the search on the Shop page to find it, or browse the whole shop below.</p>
+<p><a class="pd-buy" href="shop.html">Browse the Shop &rarr;</a></p>
+<p class="pd-note">Looking for something specific? Try the search box at the top of the page.</p>
+</div></div></noscript>
 <div id="detail"></div>
 <h2 style="color:#14243A;margin-top:8px">Related Products</h2>
 <div class="product-grid" id="related"></div>
@@ -125,7 +131,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 <div class="foot-bottom">© 2026 Quelia Finds — Discover Something Better. Some links are affiliate links; we may earn a small commission at no extra cost to you.</div>
 </footer>
 
-<script src="products.js?v=291"></script>
+<script src="products.js?v=292"></script>
 <script>
 const id = new URLSearchParams(location.search).get("id");
 const p = (typeof PRODUCTS !== "undefined") ? PRODUCTS.find(x => x.id === id) : undefined;
@@ -148,9 +154,9 @@ function pkrHtml(x) {
 let relList = [];
 function relatedHtml() { return relList.map(x => `
 <article class="p-card">
-  <a class="p-media" href="product.html?id=${x.id}"><img src="${x.images[0]}" alt="${x.short}" loading="lazy"></a>
+  <a class="p-media" href="products/${x.id}.html"><img src="${x.images[0]}" alt="${x.short}" loading="lazy"></a>
   <div class="p-body">
-    <h3><a href="product.html?id=${x.id}">${x.short}</a></h3>
+    <h3><a href="products/${x.id}.html">${x.short}</a></h3>
     <div class="p-cat">${x.categoryName}</div>
     <div class="p-price">${priceHtml(x)}</div>${pkrHtml(x)}
     <a class="p-buy" href="${x.link}" target="_blank" rel="noopener">Buy Now →</a>
@@ -158,7 +164,7 @@ function relatedHtml() { return relList.map(x => `
   </div>
 </article>`).join(""); }
 function copyProductLink(id, btn) {
-  const url = "https://queliafinds.publicvm.com/product.html?id=" + id;
+  const url = "https://queliafinds.publicvm.com/products/" + id + ".html";
   const done = () => { const t = btn.dataset.label || btn.textContent; btn.dataset.label = t; btn.textContent = "✓ Copied!"; setTimeout(() => { btn.textContent = t; }, 2000); };
   const fallback = () => { const ta = document.createElement("textarea"); ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta); };
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done).catch(fallback); }
@@ -185,16 +191,16 @@ if (!p) {
   document.getElementById("related").innerHTML = "";
 } else {
   document.title = p.short + " — Quelia Finds";
-  document.getElementById("canonicalLink").href = "https://queliafinds.publicvm.com/product.html?id=" + p.id;
+  document.getElementById("canonicalLink").href = "https://queliafinds.publicvm.com/products/" + p.id + ".html";
   // Per-product SEO: meta description + Open Graph tags from the product.
   setMeta('meta[name="description"]', p.short + " — Quelia Finds. " + (p.desc || "").slice(0, 120));
   setMeta('meta[property="og:title"]', p.short + " — Quelia Finds");
   setMeta('meta[property="og:description"]', (p.desc || p.short).slice(0, 160));
   setMeta('meta[property="og:image"]', p.images[0]);
-  setMeta('meta[property="og:url"]', "https://queliafinds.publicvm.com/product.html?id=" + p.id);
+  setMeta('meta[property="og:url"]', "https://queliafinds.publicvm.com/products/" + p.id + ".html");
   // Per-product structured data (Product JSON-LD) — only real fields from products.js.
   // No aggregateRating: products.js carries no rating/review data, so none is claimed.
-  var _ld = {"@context":"https://schema.org","@type":"Product","name":p.short,"image":p.images[0],"description":(p.desc||p.short).slice(0,300),"category":p.categoryName,"url":"https://queliafinds.publicvm.com/product.html?id="+p.id,"offers":{"@type":"Offer","url":p.link,"priceCurrency":"USD","price":p.price,"availability":"https://schema.org/InStock"}};
+  var _ld = {"@context":"https://schema.org","@type":"Product","name":p.short,"image":p.images[0],"description":(p.desc||p.short).slice(0,300),"category":p.categoryName,"url":"https://queliafinds.publicvm.com/products/"+p.id+".html","offers":{"@type":"Offer","url":p.link,"priceCurrency":"USD","price":p.price,"availability":"https://schema.org/InStock"}};
   document.getElementById("productJsonLd").textContent = JSON.stringify(_ld);
   document.getElementById("crumbName").textContent = p.short;
   const rating = p.rating ? `<div class="p-rating">★ ${p.rating}</div>` : "";
