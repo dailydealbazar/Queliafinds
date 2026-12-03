@@ -246,7 +246,7 @@ function card(p) {
 }
 
 function copyProductLink(id, btn) {
-  const url = "https://queliafinds.publicvm.com/products/" + id + ".html;
+  const url = "https://queliafinds.publicvm.com/products/" + id + ".html";
   const done = () => { const t = btn.dataset.label || btn.textContent; btn.dataset.label = t; btn.textContent = "✓ Copied!"; setTimeout(() => { btn.textContent = t; }, 2000); };
   const fallback = () => { const ta = document.createElement("textarea"); ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta); };
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done).catch(fallback); }
