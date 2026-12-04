@@ -159,7 +159,7 @@ function relatedHtml() { return relList.map(x => `
     <h3><a href="products/${x.id}.html">${x.short}</a></h3>
     <div class="p-cat">${x.categoryName}</div>
     <div class="p-price">${priceHtml(x)}</div>${pkrHtml(x)}
-    <a class="p-buy" href="${x.link}" target="_blank" rel="noopener">Buy Now →</a>
+    <a class="p-buy" href="${x.link}" target="_blank" rel="sponsored noopener">Buy Now →</a>
     <button class="p-copy" onclick="copyProductLink('${x.id}', this)">🔗 Copy Link</button>
   </div>
 </article>`).join(""); }
@@ -224,12 +224,12 @@ if (!p) {
     <table class="pd-specs">
       ${p.specs.map(s => `<tr><td>${s[0]}</td><td>${s[1]}</td></tr>`).join("")}
     </table>
-    <a class="pd-buy" href="${p.link}" target="_blank" rel="noopener">BUY NOW →</a>
+    <a class="pd-buy" href="${p.link}" target="_blank" rel="sponsored noopener">BUY NOW →</a>
     <button class="pd-copy" onclick="copyProductLink('${p.id}', this)">🔗 Copy Link</button>
     <p class="aff-note">Affiliate link — if you buy through it, we may earn a small commission at no extra cost to you. <a href="affiliate-disclosure.html">Learn more</a>.</p>
     <div class="delivery-box"><h4>Delivery</h4><p>Delivery: ships from the AliExpress seller — estimated delivery varies by country (check on AliExpress). Buyer Protection applies. Payment is made on AliExpress — no Cash on Delivery.</p></div>
     <div class="pd-trust"><span>🔒 Secure checkout on AliExpress</span><span>🛡️ Buyer Protection</span><span>⭐ Real reviews on AliExpress</span></div>
-    <div class="ship-box"><h4>Shipping &amp; Returns</h4><p>This product is sold and shipped by the AliExpress seller. Shipping cost, delivery time and returns follow the seller's policy on the AliExpress product page — please check them there before you buy. <a href="${p.link}" target="_blank" rel="noopener">See shipping details &amp; real customer reviews on AliExpress →</a></p></div>
+    <div class="ship-box"><h4>Shipping &amp; Returns</h4><p>This product is sold and shipped by the AliExpress seller. Shipping cost, delivery time and returns follow the seller's policy on the AliExpress product page — please check them there before you buy. <a href="${p.link}" target="_blank" rel="sponsored noopener">See shipping details &amp; real customer reviews on AliExpress →</a></p></div>
     <p class="pd-note">This is an affiliate website. Buying opens the product on AliExpress — your order, payment, shipping and delivery are handled by AliExpress and the seller. We do not sell products directly and there is no checkout on this website.</p>
   </div>
 </div>`;
