@@ -3326,7 +3326,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/travel-thermal-coffee-mug-tumbler-304-steel/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/travel-thermal-coffee-mug-tumbler-304-steel/ad-photo.png",
-    desc: "Travel thermal coffee mug tumbler in 304 stainless steel — insulated and leakproof for coffee on the go.",
+    desc: "A travel mug made for coffee on the go. The cup is built from 304 stainless steel and insulated, so hot drinks stay warm while you carry it, and the leakproof seal means it can travel in a bag without spilling. It suits commutes, desk work and travel days — anywhere a paper cup would be awkward. What to check before buying: the listing does not state the capacity on this page, so confirm the size on the AliExpress listing before ordering, and check the lid seal when it arrives. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Material", "304 stainless steel"], ["Type", "Insulated tumbler"], ["Feature", "Leakproof"]],
     added: 129,
     popular: false
@@ -5441,7 +5441,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/oil-spray-bottle-bbq-cooking/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/oil-spray-bottle-bbq-cooking/ad-photo.png",
-    desc: "Oil spray bottle — BBQ cooking olive oil sprayer, plastic baking oil spray bottle for kitchen use.",
+    desc: "A spray bottle that mists oil instead of pouring it. A light, even coat over a pan, a BBQ grill or a baking tray uses less oil than pouring from a bottle, and the same bottle works for olive oil or vinegar. It comes in 200, 300 and 500 ml sizes and the body is plastic. What to check before buying: pick the size that fits your cooking — a bigger bottle for daily use, a smaller one if it will sit in a cupboard — and check the listing for how the sprayer comes apart for cleaning. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Capacity", "200 / 300 / 500 ml"], ["Use", "BBQ cooking olive oil sprayer"], ["Material", "Plastic"], ["Type", "Oil spray bottle, vinegar bottle or oil brush"]],
     added: 213,
     popular: false
@@ -6148,7 +6148,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/airfryer-silicone-basket-reusable/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/airfryer-silicone-basket-reusable/ad-photo.png",
-    desc: "Reusable silicone airfryer basket — baking tray and silicone mold for pizza, fried chicken and more.",
+    desc: "A reusable silicone basket for the air fryer. It works as a baking tray and a mold for pizza, fried chicken and more, catching crumbs and grease so the fryer basket stays cleaner — and it can be used again instead of disposable liners. What to check before buying: measure your air fryer basket and compare it with the dimensions on the AliExpress listing, since a basket that is too big will not sit flat. It suits anyone who uses an air fryer most days. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Type", "Reusable silicone basket"], ["Use", "Airfryer baking tray / silicone mold"], ["Foods", "Pizza, fried chicken"], ["Material", "Silicone"]],
     added: 241,
     popular: false
