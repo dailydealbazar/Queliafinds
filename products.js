@@ -5870,7 +5870,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/air-fryer-paper-liners-50-packs/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/air-fryer-paper-liners-50-packs/ad-photo.png",
-    desc: "50 packs of non-stick paper liners for air fryer — for baking and microwave ovens, easy to clean and separate.",
+    desc: "A pack of 50 non-stick paper liners for the air fryer. They sit under food while it cooks, catching crumbs and grease so the fryer basket stays cleaner, and they can also be used for baking and in microwave ovens. Because they are disposable, there is no washing up afterwards — just lift the liner out and throw it away. What to check before buying: the listing does not state the liner diameter on this page, so measure your air fryer basket and confirm the size on the AliExpress listing, since a liner that is too big will not sit flat. It suits anyone who uses an air fryer most days. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Packs", "50 packs"], ["Type", "Non-stick paper liners"], ["Use", "Air fryer, baking, microwave ovens"], ["Care", "Easy to clean, separate"]],
     added: 230,
     popular: false
@@ -6047,7 +6047,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/food-thermometer-tp300-digital-kitchen/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/food-thermometer-tp300-digital-kitchen/ad-photo.png",
-    desc: "TP300 digital kitchen food thermometer — water, oil and meat cooking probe for BBQ and electronic ovens.",
+    desc: "A digital food thermometer for checking that meat is cooked through. The TP300 probe reads water, oil and meat, so it works for roasting, frying, BBQ and oven cooking, with an accuracy of plus or minus 1 degree and a resolution of 0.1 degrees. A quick reading takes the guesswork out of cooking — no more cutting into a roast to check it. What to check before buying: the probe length and full temperature range are not stated on this page, so confirm both on the AliExpress listing before ordering. It suits home cooks who roast, grill or fry regularly. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Type", "TP300 digital food thermometer"], ["Use", "Meat cooking, water, oil, BBQ"], ["Probe", "Food probe thermometer"], ["Accuracy", "±1°C/°F, resolution 0.1°C/°F"]],
     added: 237,
     popular: false
@@ -6753,7 +6753,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/precision-edge-kitchen-knife-sharpener/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/precision-edge-kitchen-knife-sharpener/ad-photo.png",
-    desc: "Precision Edge professional kitchen knife sharpener — tungsten and diamond ceramic whetstone for all blades, including garden scissors.",
+    desc: "A kitchen knife sharpener that uses tungsten and diamond ceramic to put an edge back on a dull blade. It works on kitchen knives and, according to the listing, on garden scissors too, so one small tool can cover the blades you use most. A sharp knife cuts more safely and cleanly than a blunt one, and this costs far less than a new set of knives. What to check before buying: check the AliExpress listing for which blade types it covers and follow the sharpening instructions there, since the wrong angle will not give a good edge. It suits anyone whose kitchen knives have gone blunt. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Type", "Kitchen knife sharpener"], ["Material", "Tungsten and diamond ceramic"], ["Use", "All blades, garden scissors"]],
     added: 265,
     popular: false
@@ -7258,7 +7258,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/2-pack-towels-strong-water-absorption/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/2-pack-towels-strong-water-absorption/ad-photo.png",
-    desc: "2-pack striped towels with strong water absorption — green and grey striped bath towels, 72 x 33cm.",
+    desc: "A two-pack of striped towels made to absorb water fast. The set comes in green and grey stripes, and the listing promises strong water absorption, so they work as everyday towels for hands, face or after a shower. At 72 x 33 cm they are closer to hand-towel size than a full bath towel, which makes them easy to hang and quick to dry. What to check before buying: the listing does not state the material on this page, so confirm it on the AliExpress listing before ordering, and check the size fits your rail or hook. It suits anyone who wants a cheap spare pair of towels for the bathroom or kitchen. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Type", "2-pack striped towels"], ["Size", "72 x 33cm"], ["Colours", "Green and grey stripes"], ["Feature", "Strong water absorption"]],
     added: 285,
     popular: false
@@ -7889,7 +7889,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/mini-garlic-grinder-press-kitchen/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/mini-garlic-grinder-press-kitchen/ad-photo.png",
-    desc: "Mini garlic grinder — creative garlic press for manual garlic mashing, a green kitchen gadget.",
+    desc: "A small manual garlic press for crushing garlic without a knife. It grinds and mashes cloves by hand, so it is ready in seconds and easy to rinse afterwards, and it comes in green or rose red. Its mini size suits small kitchens and drawers where a full-size press would be in the way. What to check before buying: it is a small press, so check the size on the AliExpress listing if you want to crush several cloves at once, and pick your colour — green or rose red — when ordering. It suits anyone who cooks with fresh garlic most days. See also our Home & Kitchen Finds Under $10 guide for more kitchen picks under $10.",
     specs: [["Type", "Mini garlic grinder"], ["Feature", "Manual garlic press and masher"], ["Use", "Kitchen gadget"], ["Colors", "Green, Rose Red"]],
     added: 310,
     popular: false
