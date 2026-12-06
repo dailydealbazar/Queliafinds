@@ -125,7 +125,7 @@ const PRODUCTS = [
     ],
     video: "assets/products/men-winter-boots-plush/ad-video.mp4",
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/men-winter-boots-plush/ad-photo.png",
-    desc: "Men's 2025 new winter slippers — warm plush sneakers, waterproof and non-slip. Soft warm lining for cold days, indoors and outdoors.",
+    desc: "Men's winter boots made for cold days, indoors and out. The soft plush lining keeps feet warm, while the waterproof upper keeps out rain and slush and the non-slip sole gives grip on wet floors and pavements. They are light, slip-on sneakers in a winter style, easy to put on and take off at the door. What to check before buying: check the size chart on the AliExpress listing before ordering, since sizes vary by seller, and confirm the fit when they arrive. Check the sole grip on a wet surface and the waterproofing on first wear. They suit anyone who wants warm, easy winter footwear without heavy boots.",
     specs: [["Type", "Winter slippers / plush sneakers"], ["Features", "Waterproof, non-slip"], ["Lining", "Warm plush"], ["Season", "Winter 2025"]],
     added: 5,
     popular: true
@@ -1135,7 +1135,7 @@ const PRODUCTS = [
     ],
     video: "assets/products/a13i-wood-grain-aromatherapy-diffuser/ad-video.mp4",
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/a13i-wood-grain-aromatherapy-diffuser/ad-photo.png",
-    desc: "A13I wood grain aromatherapy diffuser, 500ml ultrasonic air humidifier with essential aroma oils — quiet mist for home and office.",
+    desc: "A 500ml ultrasonic aromatherapy diffuser with a wood-grain finish for home or office. It turns water into a quiet, cool mist, and the timer can be set to 1, 3 or 6 hours, so it runs for as long as you need it and then stops. The wood-grain finish suits a bedroom, desk or living room without standing out. What to check before buying: it uses a US plug at 110V, so buyers on 220V mains need an adapter or converter before ordering. Check the water level before switching it on, and check the listing for which oils it supports. It suits anyone who wants gentle background scent in a dry room.",
     specs: [["Capacity", "500 ml"], ["Type", "Ultrasonic diffuser"], ["Timer", "1/3/6 h"], ["Material", "ABS+PP"], ["Finish", "Wood grain"], ["Color", "Light"], ["Plug", "US plug, 110V — adapter/converter needed for 220V (Kazakhstan)"]],
     added: 45,
     popular: false
@@ -26639,7 +26639,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/20cm-kitchen-grater-lemon-citrus-zester/ad-photo.png",
-    desc: "20cm kitchen grater, lemon citrus zester.",
+    desc: "A 20cm hand grater for fine zest and grating in the kitchen. It is sized for citrus zest — lemon, lime and orange — and the same fine blade works for cheese, garlic and ginger, adding flavour without extra tools. At 20cm long it fits in a drawer and is easy to hold over a bowl or a plate. What to check before buying: confirm the 20cm length on the AliExpress listing and check the listing photos for the blade style and handle shape. Rinse it straight after use and dry it before putting it away, so fine food does not dry onto the blade. It suits everyday cooks who zest citrus often and want a simple, cheap tool for the job.",
     specs: [["Type", "20cm Kitchen Grater Lemon Citrus Zester (per listing)"], ["Seller", "Shop1102802321 Store 94.5%"]],
     added: 1056,
     popular: false
