@@ -5290,7 +5290,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/jbl-clip-5-portable-speaker/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/jbl-clip-5-portable-speaker/ad-photo.png",
-    desc: "JBL Clip 5 portable speaker — clip-on portable speaker for outdoor and everyday use.",
+    desc: "The JBL Clip 5 is a small portable Bluetooth speaker built to travel with you. Its built-in carabiner clips to a bag, belt loop or bike, so it goes where you go. It plays for up to 10 hours on a charge and is rated IP67 waterproof and dustproof, so rain, dust and splashes are not a worry. The sound is bigger than the speaker looks, with clear JBL audio from a pocket-sized body. What to check before buying: confirm the Clip 5 model on the AliExpress listing and check the listing photos for the colour and clip style. Charge it fully before first use and test the Bluetooth pairing with your phone. It suits anyone who wants a tough little speaker for outdoors, travel and everyday listening.",
     specs: [["Type", "Portable Bluetooth speaker"], ["Playtime", "10 hours"], ["Rating", "IP67 waterproof and dustproof"], ["Model", "Clip 5"]],
     added: 207,
     popular: false
@@ -23939,7 +23939,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/vintage-carved-eye-of-god-mens-stress-fidget-spinner-ring/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/vintage-carved-eye-of-god-mens-stress-fidget-spinner-ring/ad-photo.png",
-    desc: "Vintage carved Eye of God men's stress ring — rotating anxiety stainless steel fidget spinner ring.",
+    desc: "A vintage-style men's ring with a spinning centre band, made to fidget with. The carved Eye of God design gives it a detailed look, while the centre band spins freely around the ring — a way to keep your hands busy while thinking or waiting. It is made of stainless steel, so it resists tarnish and everyday wear, and it comes in sizes 7 to 11 in silver, gold or black. What to check before buying: measure your finger and match it to the size chart on the AliExpress listing, since ring sizes vary by seller, and pick your colour. Check the listing photos for the carving detail. It suits anyone who likes a fidget ring with a vintage look, or wants a small gift for a man who fidgets.",
     specs: [["Type", "Vintage carved Eye of God men's stress ring, brand yiustar (per listing)"], ["Features", "Rotating anxiety, stainless steel fidget spinner ring (per listing)"], ["Sizes", "Sizes 7-11; silver/gold/black (per listing)"]],
     added: 947,
     popular: false
