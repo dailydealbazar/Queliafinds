@@ -91,6 +91,9 @@ def build_page(p, by_id, products, template):
     url = static_url(slug)
     short = p["short"]
     desc = p.get("desc") or short
+    # Day-21: first sentence of the description for the mobile snapshot.
+    _dot = desc.find(". ")
+    desc_one = desc[:_dot + 1] if _dot > 0 else desc
     # --- head ---
     head = template["head"]
     # Baked SEO tags replace the template's generic ones.
@@ -149,6 +152,12 @@ def build_page(p, by_id, products, template):
                     for s in p.get("specs") or [])
     detail = """
 <div class="pd-layout">
+  <div class="pd-snap">
+    <div class="pd-snap-name">%(name)s</div>
+    <div class="pd-price">%(price)s</div>
+    <p class="pd-snap-one">%(desc_one)s</p>
+    <a class="pd-buy" href="%(link)s" target="_blank" rel="sponsored noopener">BUY NOW →</a>
+  </div>
   <div class="pd-gallery">
     %(main_media)s
     <div class="pd-thumbs">
@@ -178,6 +187,7 @@ def build_page(p, by_id, products, template):
              "badge": badge, "name": esc(p["name"]), "price": price_html(p),
              "rating": rating, "cat": esc(p["category"]),
              "catname": esc(p["categoryName"]), "desc": esc(desc),
+             "desc_one": esc(desc_one),
              "specs": specs, "link": esc(p["link"]), "url": url}
     # --- related: up to 8 same-category, then fill from the rest ---
     same = [x for x in products if x["id"] != slug and x["category"] == p["category"]]

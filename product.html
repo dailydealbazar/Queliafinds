@@ -36,6 +36,22 @@ try {
 </script>
 <script type="application/ld+json" id="productJsonLd"></script>
 <link rel="stylesheet" href="style.css?v=200">
+<style>
+/* Day-21 traffic fix: mobile Quick Product Snapshot — name + price + one-line
+   summary + BUY NOW at the very top on phones (<=900px), so first-time mobile
+   visitors see the price and the purchase action without scrolling past the
+   gallery, description and spec table. Hidden on desktop (the info column
+   already shows all of this above the fold). */
+.pd-snap{display:none}
+@media(max-width:900px){
+  .pd-snap{display:block;margin:2px 0 18px}
+  .pd-snap-name{font-size:22px;line-height:1.3;font-weight:800;color:var(--navy)}
+  .pd-snap .pd-price{font-size:26px;margin-top:6px}
+  .pd-snap-one{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.5}
+  .pd-snap .pd-buy{margin-top:12px}
+}
+html[data-theme="dark"] .pd-snap-name{color:#EDF2F8}
+</style>
 <script src="countries.js?v=3"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7057239487273648"
      crossorigin="anonymous"></script>
@@ -205,8 +221,18 @@ if (!p) {
   document.getElementById("crumbName").textContent = p.short;
   const rating = p.rating ? `<div class="p-rating">★ ${p.rating}</div>` : "";
   const badge = p.badge ? `<span class="p-badge" style="position:static">${p.badge}</span>` : "";
+  // Day-21: first sentence of the description for the mobile snapshot.
+  const _snapSrc = p.desc || p.short;
+  const _dot = _snapSrc.indexOf(". ");
+  const snapOne = _dot > 0 ? _snapSrc.slice(0, _dot + 1) : _snapSrc;
   document.getElementById("detail").innerHTML = `
 <div class="pd-layout">
+  <div class="pd-snap">
+    <div class="pd-snap-name">${p.name}</div>
+    <div class="pd-price">${priceHtml(p)}</div>
+    <p class="pd-snap-one">${snapOne}</p>
+    <a class="pd-buy" href="${p.link}" target="_blank" rel="sponsored noopener">BUY NOW →</a>
+  </div>
   <div class="pd-gallery">
     ${p.video ? `<video id="mainMedia" src="${p.video}" poster="${p.poster}" controls muted loop playsinline preload="metadata"></video>` : `<img id="mainMedia" src="${p.images[0]}" alt="${p.short}">`}
     <div class="pd-thumbs">
