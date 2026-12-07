@@ -27418,6 +27418,155 @@ const PRODUCTS = [
     added: 1087,
     popular: false
   }
+,
+  {
+    id: "cats-eye-press-on-nails-short-almond",
+    name: "10pcs Handmade Press On Nails Solid Color Glossy Glass Beads Cat's Eye False Nails Full Cover Short Almond Fake Nail For Women",
+    short: "Cat's Eye Press On Nails Short Almond",
+    price: 6.05,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "fashion-beauty",
+    categoryName: "Fashion & Beauty",
+    link: "https://s.click.aliexpress.com/e/_c3q9D47P",
+    images: [
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/cats-eye-press-on-nails-short-almond/main.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/cats-eye-press-on-nails-short-almond/photo-2.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/cats-eye-press-on-nails-short-almond/photo-3.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/cats-eye-press-on-nails-short-almond/photo-4.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/cats-eye-press-on-nails-short-almond/photo-5.jpg"
+    ],
+    poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/cats-eye-press-on-nails-short-almond/ad-photo.png",
+    desc: "10pcs handmade press on nails, solid color, glossy glass beads cat's eye, full cover short almond fake nails for women. Note: handmade 10-piece set — different from the 24-piece grey cat-eye almond set already in the shop; only 8 left at check; free shipping on orders over $10.",
+    specs: [["Type", "10pcs Handmade Press On Nails Solid Color Glossy Glass Beads Cat's Eye False Nails Full Cover Short Almond Fake Nail For Women (per listing)"], ["Seller", "Unique Nail Art Store 96.6%"], ["Pieces", "10 pcs"], ["Shape", "Short almond"], ["Finish", "Glossy glass beads cat's eye"]],
+    added: 1088,
+    popular: false
+  },
+  {
+    id: "anlan-ultrasonic-skin-scrubber-facial-cleaner",
+    name: "ANLAN Ultrasonic Skin Scrubber Deep Cleaning Peeling Shovel Limpiador Facial Skin Care Face Lifting Machine Ultrasonic Cleaner",
+    short: "ANLAN Ultrasonic Skin Scrubber Facial Cleaner",
+    price: 24.99,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "fashion-beauty",
+    categoryName: "Fashion & Beauty",
+    link: "https://s.click.aliexpress.com/e/_c2uEJOjR",
+    images: [
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/anlan-ultrasonic-skin-scrubber-facial-cleaner/main.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/anlan-ultrasonic-skin-scrubber-facial-cleaner/photo-2.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/anlan-ultrasonic-skin-scrubber-facial-cleaner/photo-3.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/anlan-ultrasonic-skin-scrubber-facial-cleaner/photo-4.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/anlan-ultrasonic-skin-scrubber-facial-cleaner/photo-5.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/anlan-ultrasonic-skin-scrubber-facial-cleaner/photo-6.jpg"
+    ],
+    poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/anlan-ultrasonic-skin-scrubber-facial-cleaner/ad-photo.png",
+    desc: "ANLAN ultrasonic skin scrubber, deep cleaning peeling shovel, facial skin care, face lifting machine, ultrasonic cleaner.",
+    specs: [["Type", "ANLAN Ultrasonic Skin Scrubber Deep Cleaning Peeling Shovel Limpiador Facial Skin Care Face Lifting Machine Ultrasonic Cleaner (per listing)"], ["Seller", "Anlan Official Store 97.6%"], ["Function", "Deep cleaning, peeling, face lifting"]],
+    added: 1089,
+    popular: false
+  },
+  {
+    id: "edc-fidget-sliders-magnetic-push-egg",
+    name: "EDC Fidget Sliders Fidget Toys Tuning Fork Fidget Spinner Magnetic Push Egg Mechanical Ratchet Slider Crisp Sound",
+    short: "EDC Fidget Sliders Magnetic Push Egg",
+    price: 24.42,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "toys-gifts",
+    categoryName: "Toys & Gifts",
+    link: "https://s.click.aliexpress.com/e/_c313wztJ",
+    images: [
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/edc-fidget-sliders-magnetic-push-egg/main.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/edc-fidget-sliders-magnetic-push-egg/photo-2.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/edc-fidget-sliders-magnetic-push-egg/photo-3.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/edc-fidget-sliders-magnetic-push-egg/photo-4.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/edc-fidget-sliders-magnetic-push-egg/photo-5.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/edc-fidget-sliders-magnetic-push-egg/photo-6.jpg"
+    ],
+    poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/edc-fidget-sliders-magnetic-push-egg/ad-photo.png",
+    desc: "EDC fidget sliders, fidget toys, tuning fork fidget spinner, magnetic push egg, mechanical ratchet slider, crisp sound. Note: recommended age 14+ — not for young children; limit 1 per shopper at this price.",
+    specs: [["Type", "EDC Fidget Sliders Fidget Toys Tuning Fork Fidget Spinner Magnetic Push Egg Mechanical Ratchet Slider Crisp Sound (per listing)"], ["Seller", "Tina EDC Store 95.5%"], ["Features", "Magnetic push egg, mechanical ratchet slider, crisp sound"], ["Age", "14+"]],
+    added: 1090,
+    popular: false
+  },
+  {
+    id: "timemore-chestnut-c3s-pro-manual-coffee-grinder",
+    name: "TIMEMORE Store Chestnut C3S PRO Manual Coffee Grinder Capacity 25g Hand Adjustable Steel Core Burr Send Cleaning Brush",
+    short: "TIMEMORE Chestnut C3S PRO Manual Coffee Grinder",
+    price: 74.81,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "home-kitchen",
+    categoryName: "Home & Kitchen",
+    link: "https://s.click.aliexpress.com/e/_c2ulNqsD",
+    images: [
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/timemore-chestnut-c3s-pro-manual-coffee-grinder/main.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/timemore-chestnut-c3s-pro-manual-coffee-grinder/photo-2.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/timemore-chestnut-c3s-pro-manual-coffee-grinder/photo-3.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/timemore-chestnut-c3s-pro-manual-coffee-grinder/photo-4.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/timemore-chestnut-c3s-pro-manual-coffee-grinder/photo-5.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/timemore-chestnut-c3s-pro-manual-coffee-grinder/photo-6.jpg"
+    ],
+    poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/timemore-chestnut-c3s-pro-manual-coffee-grinder/ad-photo.png",
+    desc: "TIMEMORE Chestnut C3S PRO manual coffee grinder, capacity 25g, hand adjustable steel core burr, cleaning brush included. Note: this is the C3S PRO with steel core burr — different from the C5/C5ESP model already in the shop.",
+    specs: [["Type", "TIMEMORE Store Chestnut C3S PRO Manual Coffee Grinder Capacity 25g Hand Adjustable Steel Core Burr Send Cleaning Brush (per listing)"], ["Seller", "SearchPean XC Store 97.2% (listing titled \"TIMEMORE Store\")"], ["Capacity", "25g"], ["Burr", "Steel core"], ["Includes", "Cleaning brush"]],
+    added: 1091,
+    popular: false
+  },
+  {
+    id: "smart-visual-ear-wax-cleaner-camera-800w-hd",
+    name: "Upgraded Smart Visual Ear Wax Cleaner With Camera 800W HD Endoscope Multi-Functional Visual Ear Cleaning Tool Includes Storage",
+    short: "Smart Visual Ear Wax Cleaner Camera 800W HD",
+    price: 24.53,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "health-care",
+    categoryName: "Health & Personal Care",
+    link: "https://s.click.aliexpress.com/e/_c4nhlehx",
+    images: [
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/smart-visual-ear-wax-cleaner-camera-800w-hd/main.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/smart-visual-ear-wax-cleaner-camera-800w-hd/photo-2.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/smart-visual-ear-wax-cleaner-camera-800w-hd/photo-3.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/smart-visual-ear-wax-cleaner-camera-800w-hd/photo-4.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/smart-visual-ear-wax-cleaner-camera-800w-hd/photo-5.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/smart-visual-ear-wax-cleaner-camera-800w-hd/photo-6.jpg"
+    ],
+    poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/smart-visual-ear-wax-cleaner-camera-800w-hd/ad-photo.png",
+    desc: "Upgraded smart visual ear wax cleaner with camera, 800W HD endoscope, multi-functional visual ear cleaning tool, includes storage. Note: this is the 800W HD model with storage — different from the 1080P 2M-pixel ear camera already in the shop; only 8 left at check.",
+    specs: [["Type", "Upgraded Smart Visual Ear Wax Cleaner With Camera 800W HD Endoscope Multi-Functional Visual Ear Cleaning Tool Includes Storage (per listing)"], ["Seller", "SUNUO Store 97.9%"], ["Camera", "800W HD endoscope"], ["Includes", "Storage"]],
+    added: 1092,
+    popular: false
+  },
+  {
+    id: "rc-mechanical-dog-ai-robot-dog-voice-command",
+    name: "RC Mechanical Dog Intelligent AI RC Robot Dog Voice Command Programmable Singing Dancing Electronic Stunt Bionic Smart Robot Dog",
+    short: "RC Mechanical Dog AI Robot Dog Voice Command",
+    price: 41.19,
+    oldPrice: null,
+    rating: null,
+    badge: "Top On Sale",
+    category: "toys-gifts",
+    categoryName: "Toys & Gifts",
+    link: "https://s.click.aliexpress.com/e/_c3m9PIXr",
+    images: [
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/rc-mechanical-dog-ai-robot-dog-voice-command/main.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/rc-mechanical-dog-ai-robot-dog-voice-command/photo-2.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/rc-mechanical-dog-ai-robot-dog-voice-command/photo-3.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/rc-mechanical-dog-ai-robot-dog-voice-command/photo-4.jpg",
+      "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/rc-mechanical-dog-ai-robot-dog-voice-command/photo-5.jpg"
+    ],
+    poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/rc-mechanical-dog-ai-robot-dog-voice-command/ad-photo.png",
+    desc: "RC mechanical dog, intelligent AI robot dog, voice command, programmable, singing dancing electronic stunt bionic smart robot dog. Note: only 3 left at check; not suitable for children under 36 months.",
+    specs: [["Type", "RC Mechanical Dog Intelligent AI RC Robot Dog Voice Command Programmable Singing Dancing Electronic Stunt Bionic Smart Robot Dog (per listing)"], ["Seller", "ANTSIR Official Store 95.6%"], ["Features", "Voice command, programmable, singing, dancing"], ["Age", "Not suitable under 36 months"]],
+    added: 1093,
+    popular: false
+  }
 
 ];
 
