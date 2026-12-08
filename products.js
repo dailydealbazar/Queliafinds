@@ -3956,7 +3956,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/russian-tactical-cotton-jacket-graphene-thermal-winter-parka/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/russian-tactical-cotton-jacket-graphene-thermal-winter-parka/ad-photo.png",
-    desc: "Russian-tactical cotton jacket — windproof, waterproof, graphene thermal, cold-resistant to -40°C, a winter army parka.",
+    desc: "The Russian-Tactical Cotton Jacket is a heavy winter army parka built for serious cold. It is listed as windproof and waterproof, with graphene thermal insulation, and cold-resistant down to minus 40 degrees Celsius, so it is made for deep-winter days rather than mild cold. The cotton parka cut gives it a rugged military look that works as an everyday winter coat. What to check before buying: read the size chart in the listing photos carefully and measure against a jacket you already own, because sizes run from S to 3XL and the fit matters more than usual on a thick parka. It suits anyone facing a hard winter who wants one warm, weatherproof coat instead of layering several thin ones.",
     specs: [["Type", "Cotton winter jacket / army parka"], ["Protection", "Windproof, waterproof, graphene thermal"], ["Cold rating", "Cold-resistant to -40°C"], ["Sizes", "S–3XL (size chart in photos)"]],
     added: 154,
     popular: false
@@ -21497,7 +21497,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/essager-15w-3-in-1-magnetic-wireless-charger/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/essager-15w-3-in-1-magnetic-wireless-charger/ad-photo.png",
-    desc: "Essager 15W 3-in-1 magnetic wireless charger — phone + smartwatch + AirPods, 96 cm retractable Type-C cable, built-in stand.",
+    desc: "The Essager 15W 3-in-1 Magnetic Wireless Charger charges three devices from one spot on your desk or bedside table. It powers a phone, a smartwatch and AirPods at the same time, so one charger replaces three cables and three plugs. The magnetic pad holds the phone in place, and the built-in stand props it up where you can see the screen while it charges. It is USB-powered and comes with a 96 cm retractable Type-C cable, which pulls back in when you are done and keeps the desk tidy. What to check before buying: confirm your phone, watch and earbuds all support wireless charging, and check the listing photos for the exact layout before ordering. It suits anyone tired of a tangle of chargers who wants one neat charging spot.",
     specs: [["Type", "Essager 15W 3-in-1 magnetic wireless charger (per listing title)"], ["Features", "Phone + smartwatch + AirPods charging, built-in stand (per listing)"], ["Power", "USB-powered, 96 cm retractable Type-C cable included (per listing)"]],
     added: 850,
     popular: false
