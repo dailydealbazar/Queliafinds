@@ -156,7 +156,7 @@ def build_page(p, by_id, products, template):
     <div class="pd-snap-name">%(name)s</div>
     <div class="pd-price">%(price)s</div>
     <p class="pd-snap-one">%(desc_one)s</p>
-    <a class="pd-buy" href="%(link)s" target="_blank" rel="sponsored noopener">BUY NOW →</a>
+    <a class="pd-buy" href="%(link)s" data-affiliate-link="true" data-product-name="%(name)s" target="_blank" rel="sponsored noopener">BUY NOW →</a>
   </div>
   <div class="pd-gallery">
     %(main_media)s
@@ -175,12 +175,12 @@ def build_page(p, by_id, products, template):
     <table class="pd-specs">
       %(specs)s
     </table>
-    <a class="pd-buy" href="%(link)s" target="_blank" rel="sponsored noopener">BUY NOW →</a>
+    <a class="pd-buy" href="%(link)s" data-affiliate-link="true" data-product-name="%(name)s" target="_blank" rel="sponsored noopener">BUY NOW →</a>
     <button class="pd-copy" onclick="copyStaticLink('%(url)s', this)">🔗 Copy Link</button>
     <p class="aff-note">Affiliate link — if you buy through it, we may earn a small commission at no extra cost to you. <a href="../affiliate-disclosure.html">Learn more</a>.</p>
     <div class="delivery-box"><h4>Delivery</h4><p>Delivery: ships from the AliExpress seller — estimated delivery varies by country (check on AliExpress). Buyer Protection applies. Payment is made on AliExpress — no Cash on Delivery.</p></div>
     <div class="pd-trust"><span>🔒 Secure checkout on AliExpress</span><span>🛡️ Buyer Protection</span><span>⭐ Real reviews on AliExpress</span></div>
-    <div class="ship-box"><h4>Shipping &amp; Returns</h4><p>This product is sold and shipped by the AliExpress seller. Shipping cost, delivery time and returns follow the seller's policy on the AliExpress product page — please check them there before you buy. <a href="%(link)s" target="_blank" rel="sponsored noopener">See shipping details &amp; real customer reviews on AliExpress →</a></p></div>
+    <div class="ship-box"><h4>Shipping &amp; Returns</h4><p>This product is sold and shipped by the AliExpress seller. Shipping cost, delivery time and returns follow the seller's policy on the AliExpress product page — please check them there before you buy. <a href="%(link)s" data-affiliate-link="true" data-product-name="%(name)s" target="_blank" rel="sponsored noopener">See shipping details &amp; real customer reviews on AliExpress →</a></p></div>
     <p class="pd-note">This is an affiliate website. Buying opens the product on AliExpress — your order, payment, shipping and delivery are handled by AliExpress and the seller. We do not sell products directly and there is no checkout on this website.</p>
   </div>
 </div>""" % {"main_media": main_media, "thumbs": thumbs, "note": note,
@@ -202,7 +202,7 @@ def build_page(p, by_id, products, template):
     <h3><a href="../products/%(id)s.html">%(short)s</a></h3>
     <div class="p-cat">%(catname)s</div>
     <div class="p-price">%(price)s</div>
-    <a class="p-buy" href="%(link)s" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" href="%(link)s" data-affiliate-link="true" data-product-name="%(short)s" target="_blank" rel="sponsored noopener">Buy Now →</a>
     <button class="p-copy" onclick="copyStaticLink('%(url)s', this)">🔗 Copy Link</button>
   </div>
 </article>""" % {"id": esc(x["id"]), "img": esc(x["images"][0]),

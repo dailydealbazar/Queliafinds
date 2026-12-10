@@ -41,6 +41,21 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 
   gtag('config', 'G-9D16Z3C9DD');
 </script>
+<script>
+// GA4 affiliate_click tracking (Traffic Day 24): Buy Now links carry
+// data-affiliate-link="true"; one delegated handler fires the event.
+document.addEventListener("click", function (event) {
+  var link = event.target.closest('a[data-affiliate-link="true"]');
+  if (!link) return;
+  if (typeof gtag === "function") {
+    gtag("event", "affiliate_click", {
+      product_name: link.dataset.productName || document.title,
+      link_url: link.href,
+      page_location: window.location.href
+    });
+  }
+});
+</script>
 <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script defer src="assets/js/ddb-live.js?v=5"></script>
@@ -239,7 +254,7 @@ function card(p) {
       </div>
       ${pkrLine(p)}
       ${rating}
-      <a class="p-buy" href="${p.link}" target="_blank" rel="sponsored noopener">Buy Now →</a>
+      <a class="p-buy" href="${p.link}" data-affiliate-link="true" data-product-name="${p.short}" target="_blank" rel="sponsored noopener">Buy Now →</a>
       <button class="p-copy" onclick="copyProductLink('${p.id}', this)">Copy Link</button>
     </div>
   </article>`;

@@ -69,6 +69,21 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 
   gtag('config', 'G-9D16Z3C9DD');
 </script>
+<script>
+// GA4 affiliate_click tracking (Traffic Day 24): Buy Now links carry
+// data-affiliate-link="true"; one delegated handler fires the event.
+document.addEventListener("click", function (event) {
+  var link = event.target.closest('a[data-affiliate-link="true"]');
+  if (!link) return;
+  if (typeof gtag === "function") {
+    gtag("event", "affiliate_click", {
+      product_name: link.dataset.productName || document.title,
+      link_url: link.href,
+      page_location: window.location.href
+    });
+  }
+});
+</script>
 <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script defer src="assets/js/ddb-live.js?v=5"></script>
@@ -118,6 +133,13 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
 <a href="products/christmas-light-clips-hooks-outdoor-string-lights.html"><img src="https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/christmas-light-clips-hooks-outdoor-string-lights/main.jpg" alt="Christmas Light Clips Hooks Outdoor"></a>
 </div>
 </div>
+</div>
+</section>
+<section class="home-section">
+<div class="wrap">
+<h2>Find Something Useful</h2>
+<p class="sub">Start with our most useful everyday picks — tech and home finds, clearly organised.</p>
+<p style="text-align:center"><a class="shop-btn" style="margin:6px 8px" href="shop.html?cat=electronics">Tech Finds — useful everyday technology →</a> <a class="shop-btn" style="margin:6px 8px" href="shop.html?cat=home-kitchen">Home Finds — practical household products →</a></p>
 </div>
 </section>
 <!-- Forgotten Battles subscribe promo (replaces empty AdSense banner, Atif 2026-11-28) -->
@@ -181,7 +203,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/bosecxting-pro-tws-earphones-hifi.html">BOSECXTING Pro TWS Earphones HiFi</a></h3>
     <div class="p-cat">Electronics</div>
     <div class="p-price">$20.65</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c3OXKgUB" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="BOSECXTING Pro TWS Earphones HiFi" href="https://s.click.aliexpress.com/e/_c3OXKgUB" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -190,7 +212,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/4-in-1-electric-bottle-wine-opener-set.html">4-in-1 Electric Bottle Wine Opener Set</a></h3>
     <div class="p-cat">Home &amp; Kitchen</div>
     <div class="p-price">$21.01</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c44xM1Wb" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="4-in-1 Electric Bottle Wine Opener Set" href="https://s.click.aliexpress.com/e/_c44xM1Wb" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -199,7 +221,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/women-faux-fur-puffer.html">Women Faux Fur Puffer Coat</a></h3>
     <div class="p-cat">Fashion &amp; Beauty</div>
     <div class="p-price">$21.64</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c3TvdKIX" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="Women Faux Fur Puffer Coat" href="https://s.click.aliexpress.com/e/_c3TvdKIX" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -208,7 +230,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/glycolic-acid-70-30ml.html">Glycolic Acid 70% 30ml</a></h3>
     <div class="p-cat">Health &amp; Personal Care</div>
     <div class="p-price">$19.47</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c2wL02o3" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="Glycolic Acid 70% 30ml" href="https://s.click.aliexpress.com/e/_c2wL02o3" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -217,7 +239,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/kids-digital-camera-unicorn-32gb.html">Kids Digital Camera Unicorn 32GB</a></h3>
     <div class="p-cat">Toys &amp; Gifts</div>
     <div class="p-price">$19.90</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c3FRcBNd" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="Kids Digital Camera Unicorn 32GB" href="https://s.click.aliexpress.com/e/_c3FRcBNd" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -226,7 +248,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/tolex-ski-bag-waterproof-ski-organizer.html">Tolex Ski Bag Waterproof Organizer</a></h3>
     <div class="p-cat">Sports &amp; Fitness</div>
     <div class="p-price">$19.53</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c3Jxw4QF" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="Tolex Ski Bag Waterproof Organizer" href="https://s.click.aliexpress.com/e/_c3Jxw4QF" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -235,7 +257,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/foldable-3-in-1-wireless-charging-station.html">Foldable 3-in-1 Wireless Charger</a></h3>
     <div class="p-cat">Mobile Accessories</div>
     <div class="p-price">$17.01</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c4lKQhC3" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="Foldable 3-in-1 Wireless Charger" href="https://s.click.aliexpress.com/e/_c4lKQhC3" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -244,7 +266,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/miniso-ms190-ai-translator-earbuds.html">MINISO MS190 AI Translator Earbuds</a></h3>
     <div class="p-cat">Digital Products</div>
     <div class="p-price">$20.27</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c4SFceW7" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="MINISO MS190 AI Translator Earbuds" href="https://s.click.aliexpress.com/e/_c4SFceW7" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 </div>
@@ -276,7 +298,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/cats-eye-press-on-nails-short-almond.html">Cat's Eye Press On Nails Short Almond</a></h3>
     <div class="p-cat">Fashion &amp; Beauty</div>
     <div class="p-price">$6.05</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c3q9D47P" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="Cat's Eye Press On Nails Short Almond" href="https://s.click.aliexpress.com/e/_c3q9D47P" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -285,7 +307,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/anlan-ultrasonic-skin-scrubber-facial-cleaner.html">ANLAN Ultrasonic Skin Scrubber Facial Cleaner</a></h3>
     <div class="p-cat">Fashion &amp; Beauty</div>
     <div class="p-price">$24.99</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c2uEJOjR" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="ANLAN Ultrasonic Skin Scrubber Facial Cleaner" href="https://s.click.aliexpress.com/e/_c2uEJOjR" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -294,7 +316,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/edc-fidget-sliders-magnetic-push-egg.html">EDC Fidget Sliders Magnetic Push Egg</a></h3>
     <div class="p-cat">Toys &amp; Gifts</div>
     <div class="p-price">$24.42</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c313wztJ" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="EDC Fidget Sliders Magnetic Push Egg" href="https://s.click.aliexpress.com/e/_c313wztJ" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 <article class="p-card">
@@ -303,7 +325,7 @@ try { if (localStorage.getItem('quelia-internal') === '1') { window['ga-disable-
     <h3><a href="products/timemore-chestnut-c3s-pro-manual-coffee-grinder.html">TIMEMORE Chestnut C3S PRO Manual Coffee Grinder</a></h3>
     <div class="p-cat">Home &amp; Kitchen</div>
     <div class="p-price">$74.81</div>
-    <a class="p-buy" href="https://s.click.aliexpress.com/e/_c2ulNqsD" target="_blank" rel="sponsored noopener">Buy Now →</a>
+    <a class="p-buy" data-affiliate-link="true" data-product-name="TIMEMORE Chestnut C3S PRO Manual Coffee Grinder" href="https://s.click.aliexpress.com/e/_c2ulNqsD" target="_blank" rel="sponsored noopener">Buy Now →</a>
   </div>
 </article>
 </div>
