@@ -167,6 +167,20 @@
         var up3 = {};
         up3["ddb/stats/total/buyClicks"] = INC;
         up3["ddb/stats/days/" + dstr + "/buyClicks"] = INC;
+        /* Day-27: product-level click log so we can see WHICH product
+           earned the click (12 Dec click was unidentifiable before). */
+        var pname = "";
+        try { pname = a.getAttribute("data-product-name") || ""; } catch (e) {}
+        if (!pname) {
+          try {
+            var pid = new URLSearchParams(location.search).get("id") || "";
+            pname = pid || document.title.replace(/\s*[—-]\s*Quelia Finds.*$/, "");
+          } catch (e) { pname = document.title; }
+        }
+        var pkey = String(pname).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80) || slug;
+        up3["ddb/stats/buyByProduct/" + pkey + "/clicks"] = INC;
+        up3["ddb/stats/buyByProduct/" + pkey + "/lastDay"] = dstr;
+        up3["ddb/stats/buyByPage/" + slug + "/clicks"] = INC;
         db.ref().update(up3).catch(function () {});
       } catch (e) {}
     });
