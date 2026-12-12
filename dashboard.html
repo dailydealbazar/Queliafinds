@@ -104,6 +104,11 @@ body{background:#f4f6fa}
 </section>
 
 <section class="panels">
+<div class="panel"><h2>🛒 Buy Now Clicks by Product</h2><div id="buyByProduct"><p class="dash-note">Abhi tak koi product-level click record nahi — 12 Dec 2026 se har Buy Now click product ke naam ke saath yahan dikhega.</p></div></div>
+<div class="panel"><h2>📍 Buy Now Clicks by Page</h2><div id="buyByPage"><p class="dash-note">Abhi tak koi record nahi.</p></div></div>
+</section>
+
+<section class="panels">
 <div class="panel"><h2>🌍 Top Countries</h2><div id="topCountries"><p class="dash-note">Abhi tak koi data nahi — pehla visitor aate hi yahan dikhega.</p></div></div>
 <div class="panel"><h2>📄 Top Pages</h2><div id="topPages"><p class="dash-note">Abhi tak koi data nahi — pehla visitor aate hi yahan dikhega.</p></div></div>
 </section>
@@ -151,7 +156,7 @@ body{background:#f4f6fa}
     return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   };
   function topList(obj, label) {
-    var arr = Object.keys(obj || {}).map(function (k) { return { k: k, v: ((obj[k] && (obj[k].pageviews || obj[k].sessions)) || 0) }; });
+    var arr = Object.keys(obj || {}).map(function (k) { return { k: k, v: ((obj[k] && (obj[k].pageviews || obj[k].sessions || obj[k].clicks)) || 0) }; });
     arr.sort(function (a, b) { return b.v - a.v; });
     return arr.slice(0, 8);
   }
@@ -182,6 +187,8 @@ body{background:#f4f6fa}
     renderList($("topCountries"), topList(stats.countries), function (k) { return k; });
     renderList($("topPages"), topList(stats.pages), function (k) { return k === "home" ? "Home" : k; });
     renderList($("topSources"), topList(stats.sources), function (k) { return k; });
+    if (stats.buyByProduct) renderList($("buyByProduct"), topList(stats.buyByProduct), function (k) { return k.replace(/-/g, " "); });
+    if (stats.buyByPage) renderList($("buyByPage"), topList(stats.buyByPage), function (k) { return k; });
     var days = [];
     for (var i = 6; i >= 0; i--) {
       var d = new Date(); d.setDate(d.getDate() - i);
