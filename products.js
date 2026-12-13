@@ -24394,7 +24394,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/granny-chic-byzantine-chain-necklace/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/granny-chic-byzantine-chain-necklace/ad-photo.png",
-    desc: "Granny Chic Byzantine chain necklace — custom length 7-40 inch, 6/8/11mm stainless steel flat Byzantine box chain.",
+    desc: "A flat Byzantine box chain necklace in stainless steel, made to a custom length from 7 to 40 inches in 6mm, 8mm or 11mm widths. Choosing your length: shorter chains sit close to the neckline and suit open collars and scoop or V-neck tops, while longer lengths fall lower on the chest and work over plain tees, shirts and knitwear. A wider 11mm chain makes a bolder statement; 6mm is the subtler everyday option. What to check before buying: measure where you want the chain to sit, then confirm the length and width you selected on the AliExpress listing before ordering. It suits anyone who wants one adjustable-look chain that works across different necklines and outfits.",
     specs: [["Type", "Granny Chic Byzantine Chain Necklace, stainless steel (per listing)"], ["Variants", "Custom length 7-40 inch, 6/8/11mm wide (per listing)"], ["Seller", "Cool Stainless Steel Jewelry Store, 92.54%"]],
     added: 965,
     popular: false
