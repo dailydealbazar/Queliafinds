@@ -40,7 +40,7 @@ try {
 /* Day-21 traffic fix: mobile Quick Product Snapshot — name + price + one-line
    summary + BUY NOW at the very top on phones (<=900px), so first-time mobile
    visitors see the price and the purchase action without scrolling past the
-   gallery, description and spec table. Hidden on desktop (the info column
+   gallery, description and spec table. Day-36 experiment: magcubic snap also shown on desktop (Buy Now above fold, 7-day test). Hidden on desktop otherwise (the info column
    already shows all of this above the fold). */
 .pd-snap{display:none}
 @media(max-width:900px){
@@ -242,7 +242,7 @@ if (!p) {
   const snapOne = _dot > 0 ? _snapSrc.slice(0, _dot + 1) : _snapSrc;
   document.getElementById("detail").innerHTML = `
 <div class="pd-layout">
-  <div class="pd-snap">
+  <div class="pd-snap"${p.id==="magcubic-hy300-pro-projector" ? ' style="display:block;margin:2px 0 18px"' : ""}>
     <div class="pd-snap-name">${p.name}</div>
     <div class="pd-price">${priceHtml(p)}</div>
     <p class="pd-snap-one">${snapOne}</p>
