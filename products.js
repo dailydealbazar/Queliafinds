@@ -25840,7 +25840,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/ergonomic-chair-cushion-inflatable/photo-5.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/ergonomic-chair-cushion-inflatable/ad-photo.png",
-    desc: "3D ergonomic chair cushion, inflatable, for long sitting.",
+desc: "3D ergonomic chair cushion, inflatable, for long sitting. Before choosing an inflatable seat cushion, check five details: dimensions and seating fit, how it is inflated, the material information provided by the seller, the available cleaning instructions, and the seller's return policy before ordering.",
     specs: [["Type", "3D Ergonomic Chair Cushion, inflatable, for long sitting (per listing)"], ["Variant", "Inflatable, for long sitting (per listing)"], ["Seller", "Airjourney Store, 91.9%"]],
     added: 1023,
     popular: false
