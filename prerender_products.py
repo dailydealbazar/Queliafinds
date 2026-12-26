@@ -184,8 +184,8 @@ def build_page(p, by_id, products, template):
     <p class="pd-note">This is an affiliate website. Buying opens the product on AliExpress — your order, payment, shipping and delivery are handled by AliExpress and the seller. We do not sell products directly and there is no checkout on this website.</p>
   </div>
 </div>""" % {"main_media": main_media, "thumbs": thumbs, "note": note,
-             "snap_style": (' style="display:block;margin:2px 0 18px"'
-                           if p["id"] == "magcubic-hy300-pro-projector" else ""),
+             "snap_style": ' style="display:block;margin:2px 0 18px"',
+                           
              "badge": badge, "name": esc(p["name"]), "price": price_html(p),
              "rating": rating, "cat": esc(p["category"]),
              "catname": esc(p["categoryName"]), "desc": esc(desc),
