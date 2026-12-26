@@ -22254,7 +22254,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/kemei-hair-clipper-kit-km-2290-km-2293-km-1102/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/kemei-hair-clipper-kit-km-2290-km-2293-km-1102/ad-photo.png",
-    desc: "Kemei hair clipper kit for men — electric shaver, hair trimmer, professional cutting machine (KM-2290, KM-2293, KM-1102).",
+    desc:"Before Choosing This Hair Tool — Here are these details worth checking before buying: Purpose: does it serve the styling purpose you need? Specifications: are its listed specifications clearly explained? Care: are cleaning and maintenance instructions provided? Returns: have you checked the seller's return policy? Review the available product information before making your choice. Kemei hair clipper kit for men — electric shaver, hair trimmer, professional cutting machine (KM-2290, KM-2293, KM-1102).",
     specs: [["Type", "Kemei hair clipper kit KM-2290 / KM-2293 / KM-1102 (per listing title)"], ["Features", "Electric shaver, hair trimmer, professional cutting machine (per listing)"], ["Power", "USB rechargeable, 100-240V, 5W (per listing)"]],
     added: 880,
     popular: false
