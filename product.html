@@ -242,7 +242,7 @@ if (!p) {
   const snapOne = _dot > 0 ? _snapSrc.slice(0, _dot + 1) : _snapSrc;
   document.getElementById("detail").innerHTML = `
 <div class="pd-layout">
-  <div class="pd-snap"${p.id==="magcubic-hy300-pro-projector" ? ' style="display:block;margin:2px 0 18px"' : ""}>
+  <div class="pd-snap" style="display:block;margin:2px 0 18px">
     <div class="pd-snap-name">${p.name}</div>
     <div class="pd-price">${priceHtml(p)}</div>
     <p class="pd-snap-one">${snapOne}</p>
