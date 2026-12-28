@@ -25247,7 +25247,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/dixsg-37-82mm-step-up-down-camera-lens-filter-ring-adapter/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/dixsg-37-82mm-step-up-down-camera-lens-filter-ring-adapter/ad-photo.png",
-    desc: "Camera lens filter ring adapter set, step up and down 37-82mm.",
+    desc: "Camera lens filter ring adapter set, step up and down 37-82mm. Before you choose: compatibility checks — check the exact filter-ring size stated in the listing, confirm the adapter matches your camera lens and filter setup, review the listed dimensions and product photos, and check the seller compatibility notes before choosing.",
     specs: [["Type", "DIXSG 37-82mm Step Up & Down Camera Lens Filter Ring Adapter (per listing)"], ["Variant", "9pc up / 9pc down / 18pc up and down (per listing)"], ["Seller", "Professional 3C Accessories Store, 93.92%"]],
     added: 999,
     popular: false
