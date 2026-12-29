@@ -20541,7 +20541,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/enchen-boost-electric-hair-clipper/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/enchen-boost-electric-hair-clipper/ad-photo.png",
-    desc: "ENCHEN Boost electric hair clipper — professional cordless haircut machine, fast Type-C charging, ceramic blade.",
+    desc: "ENCHEN Boost electric hair clipper — professional cordless haircut machine, fast Type-C charging, ceramic blade. The supplier listing shows one-button length adjustment from 0.7 to 21mm. Before choosing, check the listed features, adjustment details, photos and specifications so you know exactly what the listing includes.",
     specs: [["Type", "ENCHEN Boost electric hair clipper, professional cordless (per listing title)"], ["Features", "Fast Type-C charging, ceramic haircut machine (per listing title)"], ["Power", "USB-C rechargeable (per listing)"]],
     added: 812,
     popular: false
@@ -24394,7 +24394,7 @@ const PRODUCTS = [
       "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/granny-chic-byzantine-chain-necklace/photo-6.jpg"
     ],
     poster: "https://ik.imagekit.io/ki5k4lnvn/daily-deal-bazar/granny-chic-byzantine-chain-necklace/ad-photo.png",
-    desc: "A flat Byzantine box chain necklace in stainless steel, made to a custom length from 7 to 40 inches in 6mm, 8mm or 11mm widths. Choosing your length: shorter chains sit close to the neckline and suit open collars and scoop or V-neck tops, while longer lengths fall lower on the chest and work over plain tees, shirts and knitwear. A wider 11mm chain makes a bolder statement; 6mm is the subtler everyday option. What to check before buying: measure where you want the chain to sit, then confirm the length and width you selected on the AliExpress listing before ordering. It suits anyone who wants one adjustable-look chain that works across different necklines and outfits.",
+    desc: "A flat Byzantine box chain necklace in stainless steel, made to a custom length from 7 to 40 inches in 6mm, 8mm or 11mm widths. Choosing your length: shorter chains sit close to the neckline and suit open collars and scoop or V-neck tops, while longer lengths fall lower on the chest and work over plain tees, shirts and knitwear. A wider 11mm chain makes a bolder statement; 6mm is the subtler everyday option. What to check before buying: measure where you want the chain to sit, then confirm the length and width you selected on the AliExpress listing before ordering. It suits anyone who wants one adjustable-look chain that works across different necklines and outfits. Before choosing this Byzantine chain necklace, review the listed chain dimensions (7-40 inch lengths, 6/8/11mm widths), the stainless steel material information and the product photos, and confirm your selected length and width on the listing.",
     specs: [["Type", "Granny Chic Byzantine Chain Necklace, stainless steel (per listing)"], ["Variants", "Custom length 7-40 inch, 6/8/11mm wide (per listing)"], ["Seller", "Cool Stainless Steel Jewelry Store, 92.54%"]],
     added: 965,
     popular: false
